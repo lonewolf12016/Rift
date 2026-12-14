@@ -6,6 +6,7 @@
   <strong>Browse Plex, Jellyfin and Emby together on iPhone, iPad, Mac and Apple TV.</strong>
 </p>
 <p align="center">
+  <strong><a href="https://testflight.apple.com/join/vV9sNyu9">Join the Rift beta on TestFlight</a></strong> ·
   <a href="#try-the-demo">Try the demo</a> ·
   <a href="Setup_Guide.md">Setup and diagnostics</a> ·
   <a href="#how-playback-works">Playback</a> ·
