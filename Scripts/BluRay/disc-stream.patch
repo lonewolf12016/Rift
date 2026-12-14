@@ -1,0 +1,75 @@
+--- a/src/libbluray/bdnav/clpi_parse.c
++++ b/src/libbluray/bdnav/clpi_parse.c
+@@ -340,9 +340,15 @@
+         coarse[ii].ref_ep_fine_id = bs_read(bits, 18);
+         coarse[ii].pts_ep         = bs_read(bits, 14);
+         coarse[ii].spn_ep         = bs_read(bits, 32);
+-    }
+-
+-    if (bs_seek_byte(bits, ee->ep_map_stream_start_addr+fine_start) < 0) {
++        if (coarse[ii].ref_ep_fine_id >= ee->num_ep_fine ||
++            (ii && coarse[ii].ref_ep_fine_id <= coarse[ii - 1].ref_ep_fine_id)) {
++            BD_DEBUG(DBG_HDMV|DBG_CRIT, "clpi_parse: invalid EP fine table reference\n");
++            return 0;
++        }
++    }
++
++    if (fine_start > UINT32_MAX - ee->ep_map_stream_start_addr ||
++        bs_seek_byte(bits, ee->ep_map_stream_start_addr+fine_start) < 0) {
+         return 0;
+     }
+ 
+@@ -525,7 +531,12 @@
+ 
+ done:
+     if (before) {
+-        jj--;
++        if (--jj < entry->coarse[ii].ref_ep_fine_id) {
++            if (ii == 0) {
++                return 0;
++            }
++            ii--;
++        }
+     }
+     if (jj == end) {
+         ii++;
+@@ -551,6 +562,11 @@
+     uint32_t coarse_spn, spn;
+     int start, end;
+     int ref;
++
++    if (!cpi->num_stream_pid || !cpi->entry) {
++        *time = 0;
++        return next ? cl->clip.num_source_packets : 0;
++    }
+ 
+     // Assumes that there is only one pid of interest
+     entry = &cpi->entry[0];
+@@ -584,14 +600,20 @@
+         }
+     }
+     if (jj == end && next) {
+-        ii++;
+-        jj = 0;
++        if (++ii == entry->num_ep_coarse) {
++            *time = 0;
++            return cl->clip.num_source_packets;
++        }
++        jj = entry->coarse[ii].ref_ep_fine_id;
++        end = ii < entry->num_ep_coarse - 1 ? entry->coarse[ii+1].ref_ep_fine_id : entry->num_ep_fine;
+     } else if (spn != pkt && !next) {
+-        jj--;
+-    }
+-    if (ii == entry->num_ep_coarse) {
+-        *time = 0;
+-        return cl->clip.num_source_packets;
++        if (--jj < start) {
++            if (ii == 0) {
++                *time = 0;
++                return 0;
++            }
++            ii--;
++        }
+     }
+     coarse_spn = (entry->coarse[ii].spn_ep & ~0x1FFFF);
+     if (angle_change) {

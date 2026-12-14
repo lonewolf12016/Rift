@@ -1,0 +1,206 @@
+--- a/src/file/dl_posix.c
++++ b/src/file/dl_posix.c
+@@ -44,69 +44,11 @@
+ 
+ #include <string.h>
+ 
+-static void *_dl_dlopen(const char *path)
+-{
+-    void *result;
+-
+-    result = dlopen(path, RTLD_LAZY);
+-
+-    if (!result) {
+-        BD_DEBUG(DBG_FILE, "can't open library '%s': %s\n", path, dlerror());
+-    } else {
+-        BD_DEBUG(DBG_FILE, "opened library '%s'\n", path);
+-    }
+-
+-    return result;
+-}
+-
++/* Rift reads unencrypted disc images and does not load external modules. */
+ void *dl_dlopen(const char *path, const char *version)
+ {
+-    char *name;
+-    void *dll;
+-    int i;
+-
+-#if defined(__APPLE__)
+-    static const char ext[] = ".dylib";
+-    /*
+-      Search for the library in several locations:
+-       ""               - default search path (including DYLD_LIBRARY_PATH)
+-       @loader_path     - location of current library/binary (ex. libbluray.dylib)
+-       @executable_path - location of running binary (ex. /Applications/Some.app/Contents/MacOS)
+-       @rpath           - search rpaths of running binary (man install_name_path)
+-       /usr/local/lib/  - explicitly added path, as runtime hardened programs ignore DYLD_FALLBACK_PATH now
+-    */
+-    static const char *search_paths[] = {"", "@loader_path/lib/", "@loader_path/", "@executable_path/",
+-                                         "@executable_path/lib/", "@executable_path/../lib/",
+-                                         "@executable_path/../Resources/", "@rpath/", "/usr/local/lib/", NULL};
+-    version = NULL;
+-#else
+-    static const char ext[] = ".so";
+-    static const char *search_paths[] = {"", NULL};
+-#endif
+-
+-    for (i = 0 ; search_paths[i] ; ++i) {
+-#ifdef __OpenBSD__
+-        name = str_printf("%s%s%s", search_paths[i], path, ext);
+-#else
+-        if (version) {
+-            name = str_printf("%s%s%s.%s", search_paths[i], path, ext, version);
+-        } else {
+-            name = str_printf("%s%s%s", search_paths[i], path, ext);
+-        }
+-#endif
+-
+-        if (!name) {
+-            BD_DEBUG(DBG_FILE | DBG_CRIT, "out of memory\n");
+-            continue;
+-        }
+-
+-        dll = _dl_dlopen (name);
+-        X_FREE(name);
+-        if (dll) {
+-            return dll;
+-        }
+-    }
+-
++    (void)path;
++    (void)version;
+     return NULL;
+ }
+ 
+--- a/src/file/mount_darwin.c
++++ b/src/file/mount_darwin.c
+@@ -17,65 +17,11 @@
+  * <http://www.gnu.org/licenses/>.
+  */
+ 
+-#if HAVE_CONFIG_H
+-#include "config.h"
+-#endif
+-
+ #include "mount.h"
+-
+ #include "util/strutl.h"
+ 
+-#include <string.h>
+-
+-#define _DARWIN_C_SOURCE
+-#include <sys/stat.h>
+-
+-#include <DiskArbitration/DADisk.h>
+-
+-static char *bsdname_get_mountpoint(const char *device_path)
+-{
+-    char *result = NULL;
+-
+-    DASessionRef session = DASessionCreate(kCFAllocatorDefault);
+-    if (session) {
+-        DADiskRef disk = DADiskCreateFromBSDName(kCFAllocatorDefault, session, device_path);
+-        if (disk) {
+-            CFDictionaryRef desc = DADiskCopyDescription(disk);
+-            if (desc) {
+-                // Get Volume path as CFURL
+-                CFURLRef url = CFDictionaryGetValue(desc, kDADiskDescriptionVolumePathKey);
+-                if (url) {
+-                    // Copy Volume path as C char array
+-                    char tmp_path[PATH_MAX];
+-                    if (CFURLGetFileSystemRepresentation(url, true, (UInt8*)tmp_path, sizeof(tmp_path))) {
+-                        result = str_dup(tmp_path);
+-                    }
+-                }
+-                CFRelease(desc);
+-            }
+-            CFRelease(disk);
+-        }
+-        CFRelease(session);
+-    }
+-
+-    return result;
+-}
+-
+-
++/* Stream inputs are opened by Rift. No optical-drive mounting is needed. */
+ char *mount_get_mountpoint(const char *device_path)
+ {
+-    struct stat st;
+-    if (stat(device_path, &st) == 0) {
+-        // If it's a directory, all is good
+-        if (S_ISDIR(st.st_mode)) {
+-            return str_dup(device_path);
+-        }
+-    }
+-
+-    char *mountpoint = bsdname_get_mountpoint(device_path);
+-    if (mountpoint) {
+-        return mountpoint;
+-    }
+-
+     return str_dup(device_path);
+ }
+--- a/configure
++++ b/configure
+@@ -3621,7 +3621,7 @@
+     ;;
+   *darwin*)
+     SYS=darwin
+-    EXTRA_LIBS="${EXTRA_LIBS} -framework CoreFoundation -framework DiskArbitration"
++    EXTRA_LIBS="${EXTRA_LIBS} -framework CoreFoundation"
+     ;;
+   netbsd*)
+     SYS=netbsd
+--- a/src/libbluray/bdj/bdj.c
++++ b/src/libbluray/bdj/bdj.c
+@@ -18,6 +18,42 @@
+  * <http://www.gnu.org/licenses/>.
+  */
+ 
++#ifdef RIFT_BLURAY_MAIN_TITLE_ONLY
++#include "bdj.h"
++#include <stdlib.h>
++
++BDJAVA *bdj_open(const char *path, struct bluray *bd, const char *id, BDJ_CONFIG *config)
++{
++    (void)path; (void)bd; (void)id; (void)config;
++    return NULL;
++}
++
++void bdj_close(BDJAVA *bdjava)
++{
++    (void)bdjava;
++}
++
++int bdj_process_event(BDJAVA *bdjava, unsigned event, unsigned param)
++{
++    (void)bdjava; (void)event; (void)param;
++    return -1;
++}
++
++int bdj_jvm_available(BDJ_CONFIG *config)
++{
++    (void)config;
++    return BDJ_CHECK_NO_JVM;
++}
++
++void bdj_config_cleanup(BDJ_CONFIG *config)
++{
++    free(config->persistent_root);
++    free(config->cache_root);
++    free(config->java_home);
++    free(config->classpath[0]);
++    free(config->classpath[1]);
++}
++#else
+ #if HAVE_CONFIG_H
+ #include "config.h"
+ #endif
+@@ -1212,3 +1248,5 @@
+ 
+     return result;
+ }
++
++#endif

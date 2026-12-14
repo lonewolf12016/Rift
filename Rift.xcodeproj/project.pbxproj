@@ -1,0 +1,906 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		63087F630A964C508DC61801 /* SetupHelp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63087F630A964C508DC61800 /* SetupHelp.swift */; };
+		63087F630A964C508DC61802 /* SetupHelp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63087F630A964C508DC61800 /* SetupHelp.swift */; };
+		63087F630A964C508DC61804 /* Setup_Guide.md in Resources */ = {isa = PBXBuildFile; fileRef = 63087F630A964C508DC61803 /* Setup_Guide.md */; };
+		63087F630A964C508DC61805 /* Setup_Guide.md in Resources */ = {isa = PBXBuildFile; fileRef = 63087F630A964C508DC61803 /* Setup_Guide.md */; };
+		A74920010000000000000001 = {isa = PBXBuildFile; fileRef = A74920010000000000000011 /* ResumeInRift.swift */; };
+		A74920010000000000000002 = {isa = PBXBuildFile; fileRef = A74920010000000000000011 /* ResumeInRift.swift */; };
+		A74920010000000000000003 = {isa = PBXBuildFile; fileRef = A74920010000000000000012 /* TopShelfStore.swift */; };
+		A74920010000000000000004 = {isa = PBXBuildFile; fileRef = A74920010000000000000012 /* TopShelfStore.swift */; };
+		A74920010000000000000005 = {isa = PBXBuildFile; fileRef = A74920010000000000000013 /* ContentProvider.swift */; };
+		A74920010000000000000006 = {isa = PBXBuildFile; fileRef = A74920010000000000000014 /* RiftTopShelf.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		44B98152A6CE49128C011B21 /* DiscMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44B98152A6CE49128C011B20; };
+		44B98152A6CE49128C011B22 /* DiscMetadata.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44B98152A6CE49128C011B20; };
+		44B98152A6CE49128C011B11 /* BlurayPlayback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44B98152A6CE49128C011B10; };
+		44B98152A6CE49128C011B12 /* BlurayPlayback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44B98152A6CE49128C011B10; };
+		44B98152A6CE49128C011B14 /* libbluray notice in Resources */ = {isa = PBXBuildFile; fileRef = 44B98152A6CE49128C011B13; };
+		44B98152A6CE49128C011B15 /* libbluray notice in Resources */ = {isa = PBXBuildFile; fileRef = 44B98152A6CE49128C011B13; };
+		44B98152A6CE49128C011D06 /* FFmpeg licence in Resources */ = {isa = PBXBuildFile; fileRef = 44B98152A6CE49128C011D05; };
+		44B98152A6CE49128C011D07 /* FFmpeg licence in Resources */ = {isa = PBXBuildFile; fileRef = 44B98152A6CE49128C011D05; };
+		2E2BB8421AE64890BBE63B01 /* RiftLaunchScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2BB8421AE64890BBE63B00; };
+		2E2BB8421AE64890BBE63B02 /* RiftLaunchScreen.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2E2BB8421AE64890BBE63B00; };
+		44B98152A6CE49128C011B02 /* MKVRemux.c in Sources */ = {isa = PBXBuildFile; fileRef = 44B98152A6CE49128C011B00; };
+		44B98152A6CE49128C011B01 /* MKVRemux.c in Sources */ = {isa = PBXBuildFile; fileRef = 44B98152A6CE49128C011B00; };
+		44B98152A6CE49128C011A02 /* LocalMKVPlayback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44B98152A6CE49128C011A00; };
+		44B98152A6CE49128C011F02 /* SampleBufferPlayback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44B98152A6CE49128C011F00; };
+		44B98152A6CE49128C011E02 /* PlaybackSubtitles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44B98152A6CE49128C011E00; };
+		44B98152A6CE49128C011A01 /* LocalMKVPlayback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44B98152A6CE49128C011A00; };
+		44B98152A6CE49128C011F01 /* SampleBufferPlayback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44B98152A6CE49128C011F00; };
+		44B98152A6CE49128C011E01 /* PlaybackSubtitles.swift in Sources */ = {isa = PBXBuildFile; fileRef = 44B98152A6CE49128C011E00; };
+		43E6A55ED6AB4217BF9A6CC1 /* PlaybackLanguages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43E6A55ED6AB4217BF9A6CC0 /* PlaybackLanguages.swift */; };
+		43E6A55ED6AB4217BF9A6CC2 /* PlaybackLanguages.swift in Sources */ = {isa = PBXBuildFile; fileRef = 43E6A55ED6AB4217BF9A6CC0 /* PlaybackLanguages.swift */; };
+		7A8D95B20C9247E484142001 /* OfflineDownloads.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A8D95B20C9247E484142000 /* OfflineDownloads.swift */; };
+		7A8D95B20C9247E484142002 /* OfflineDownloads.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7A8D95B20C9247E484142000 /* OfflineDownloads.swift */; };
+		D074492D1AA640A5AC560011 /* DemoServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D074492D1AA640A5AC560010 /* DemoServer.swift */; };
+		D074492D1AA640A5AC560012 /* DemoServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = D074492D1AA640A5AC560010 /* DemoServer.swift */; };
+		D074492D1AA640A5AC560021 /* DemoMedia in Resources */ = {isa = PBXBuildFile; fileRef = D074492D1AA640A5AC560020 /* DemoMedia */; };
+		D074492D1AA640A5AC560022 /* DemoMedia in Resources */ = {isa = PBXBuildFile; fileRef = D074492D1AA640A5AC560020 /* DemoMedia */; };
+		644AD5BE092D4809B7FACFB2 /* OnlineTrailers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 644AD5BE092D4809B7FACFB1 /* OnlineTrailers.swift */; };
+		A7415123489D4AD19DF3E9C1 /* SetupWizard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7415123489D4AD19DF3E9C0 /* SetupWizard.swift */; };
+		A7415123489D4AD19DF3E9C2 /* SetupWizard.swift in Sources */ = {isa = PBXBuildFile; fileRef = A7415123489D4AD19DF3E9C0 /* SetupWizard.swift */; };
+		B81A2E57FC734A88AA172B11 /* DeviceSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81A2E57FC734A88AA172B10 /* DeviceSync.swift */; };
+		B81A2E57FC734A88AA172B12 /* DeviceSync.swift in Sources */ = {isa = PBXBuildFile; fileRef = B81A2E57FC734A88AA172B10 /* DeviceSync.swift */; };
+		187CB550C5DE4C9AB1EB2E57 /* Jellyfin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C3DF4D2B5CB436BA29CF482 /* Jellyfin.swift */; };
+		1A3F426CFDCE4307B2080E67 /* Playback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82641B324DD743A7AE4FBC71 /* Playback.swift */; };
+		1F1CC60016F84896A76B0B68 /* LibraryBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD3FE79A6BC40C68FF906B4 /* LibraryBrowser.swift */; };
+		26E868B81C0D43B199016130 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DA1C436E597E494D832E98CE /* Assets.xcassets */; };
+		29F74E1EF8744BC89455A66C /* RiftApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40FB0543B8454E5B9A6C80F4 /* RiftApp.swift */; };
+		29FFFD54E41542DCB38906A0 /* Emby.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5ECB22B5B574D3E9B2FBD3C /* Emby.swift */; };
+		440E0C77805C4595A8E8D8C9 /* Jellyfin.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5C3DF4D2B5CB436BA29CF482 /* Jellyfin.swift */; };
+		5A18060D35B54D03B477CCAB /* LibraryBrowser.swift in Sources */ = {isa = PBXBuildFile; fileRef = BFD3FE79A6BC40C68FF906B4 /* LibraryBrowser.swift */; };
+		635229AF437549D184463310 /* MediaLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6079CBCF57E34A96B3B4FAF5 /* MediaLibrary.swift */; };
+		73B52FAF8C79490D9F347802 /* LinkedLibraries.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73B52FAF8C79490D9F347801 /* LinkedLibraries.swift */; };
+		73B52FAF8C79490D9F347803 /* LinkedLibraries.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73B52FAF8C79490D9F347801 /* LinkedLibraries.swift */; };
+		73B52FAF8C79490D9F347805 /* Media/ProviderLogoCredits.txt in Resources */ = {isa = PBXBuildFile; fileRef = 73B52FAF8C79490D9F347804 /* Media/ProviderLogoCredits.txt */; };
+		73B52FAF8C79490D9F347806 /* Media/ProviderLogoCredits.txt in Resources */ = {isa = PBXBuildFile; fileRef = 73B52FAF8C79490D9F347804 /* Media/ProviderLogoCredits.txt */; };
+		73B52FAF8C79490D9F347808 /* BufferedDirectPlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73B52FAF8C79490D9F347807 /* BufferedDirectPlay.swift */; };
+		73B52FAF8C79490D9F347809 /* BufferedDirectPlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = 73B52FAF8C79490D9F347807 /* BufferedDirectPlay.swift */; };
+		7ECD52B2EB254F6685CDC190 /* Diagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67FA2DA103584B149AAA826E /* Diagnostics.swift */; };
+		31A7B05C8EF14782A615D221 /* MediaServerDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7750214E38A4142A96B7C8D /* MediaServerDiagnostics.swift */; };
+		9A6554168493499D9A7F7599 /* MediaServerAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79626CD1EAAE490E8B7686DB /* MediaServerAPI.swift */; };
+		9A90391429F0437C9DEA9413 /* Diagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = 67FA2DA103584B149AAA826E /* Diagnostics.swift */; };
+		A16C5D2D502C4E7D87A49123 /* MediaServerDiagnostics.swift in Sources */ = {isa = PBXBuildFile; fileRef = F7750214E38A4142A96B7C8D /* MediaServerDiagnostics.swift */; };
+		A59933EBC5C1489AA2059DE5 /* Plex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63085B2E458D4D279A796738 /* Plex.swift */; };
+		A62B225C8F2B4B1A99896938 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = DA1C436E597E494D832E98CE /* Assets.xcassets */; };
+		A8C5468F645D454A9907F400 /* Plex.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63085B2E458D4D279A796738 /* Plex.swift */; };
+		B971909418BE41DD9E5D7553 /* Playback.swift in Sources */ = {isa = PBXBuildFile; fileRef = 82641B324DD743A7AE4FBC71 /* Playback.swift */; };
+		D16EDE4D74754B8C910600DB /* MediaLibrary.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6079CBCF57E34A96B3B4FAF5 /* MediaLibrary.swift */; };
+		DE14EAFCC9624E93881BCA9B /* RiftApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 40FB0543B8454E5B9A6C80F4 /* RiftApp.swift */; };
+		EC3F420DAA3A4FC98CBC63B1 /* Dashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC3F420DAA3A4FC98CBC63B0 /* Dashboard.swift */; };
+		E159A46EA443465AB37C2990 /* MediaServerAPI.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79626CD1EAAE490E8B7686DB /* MediaServerAPI.swift */; };
+		FFB309C57665459DA4E6E1DD /* Emby.swift in Sources */ = {isa = PBXBuildFile; fileRef = A5ECB22B5B574D3E9B2FBD3C /* Emby.swift */; };
+		EC3F420DAA3A4FC98CBC63B2 /* Dashboard.swift in Sources */ = {isa = PBXBuildFile; fileRef = EC3F420DAA3A4FC98CBC63B0 /* Dashboard.swift */; };
+		AF933AE840164A9586312D01 /* Watchlist.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF933AE840164A9586312D00 /* Watchlist.swift */; };
+		AF933AE840164A9586312D02 /* Watchlist.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF933AE840164A9586312D00 /* Watchlist.swift */; };
+		D702B84FE1374838AB681A01 /* LibraryBrowsing.swift in Sources */ = {isa = PBXBuildFile; fileRef = D702B84FE1374838AB681A00 /* LibraryBrowsing.swift */; };
+		D702B84FE1374838AB681A02 /* LibraryBrowsing.swift in Sources */ = {isa = PBXBuildFile; fileRef = D702B84FE1374838AB681A00 /* LibraryBrowsing.swift */; };
+		A75020010000000000000001 /* ContinueWatchingSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A75020010000000000000011; };
+		A75020010000000000000002 /* ContinueWatchingSnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = A75020010000000000000011; };
+		A75020010000000000000003 /* ContinueWatchingWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A75020010000000000000012; };
+		A75020010000000000000004 /* RiftWidget.appex in Embed App Extensions */ = {isa = PBXBuildFile; fileRef = A75020010000000000000013; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		AF85E82630AC4BC6BA953001 /* MovieThemeScanner.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF85E82630AC4BC6BA953000; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		A74920010000000000000021 = {isa = PBXContainerItemProxy; containerPortal = 45AD936572CD4E5EADC10E51; proxyType = 1; remoteGlobalIDString = A74920010000000000000031; remoteInfo = RiftTopShelf; };
+		A75020010000000000000021 /* RiftWidget */ = {isa = PBXContainerItemProxy; containerPortal = 45AD936572CD4E5EADC10E51; proxyType = 1; remoteGlobalIDString = A75020010000000000000031; remoteInfo = RiftWidget; };
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		A74920010000000000000022 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (A74920010000000000000006, );
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A75020010000000000000022 /* Embed App Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (A75020010000000000000004, );
+			name = "Embed App Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		63087F630A964C508DC61800 /* SetupHelp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupHelp.swift; sourceTree = "<group>"; };
+		63087F630A964C508DC61803 /* Setup_Guide.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Setup_Guide.md; sourceTree = SOURCE_ROOT; };
+		A74920010000000000000011 /* ResumeInRift.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ResumeInRift.swift; sourceTree = "<group>"; };
+		A74920010000000000000012 /* TopShelfStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TopShelfStore.swift; sourceTree = "<group>"; };
+		A74920010000000000000013 /* ContentProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentProvider.swift; sourceTree = "<group>"; };
+		A74920010000000000000014 /* RiftTopShelf.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = RiftTopShelf.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A74920010000000000000015 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A74920010000000000000016 /* AppGroup.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AppGroup.entitlements; sourceTree = "<group>"; };
+		44B98152A6CE49128C011B20 /* DiscMetadata.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DiscMetadata.swift; sourceTree = "<group>"; };
+		44B98152A6CE49128C011B10 /* BlurayPlayback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BlurayPlayback.swift; sourceTree = "<group>"; };
+		44B98152A6CE49128C011B13 /* COPYING.libbluray */ = {isa = PBXFileReference; lastKnownFileType = text; path = Scripts/BluRay/COPYING.libbluray; sourceTree = SOURCE_ROOT; };
+		44B98152A6CE49128C011D00 /* HybridPlayback.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Scripts/HybridPlayback.xcconfig; sourceTree = SOURCE_ROOT; };
+		44B98152A6CE49128C011D05 /* COPYING.LGPLv2.1 */ = {isa = PBXFileReference; lastKnownFileType = text; path = Scripts/FFmpeg/COPYING.LGPLv2.1; sourceTree = SOURCE_ROOT; };
+		2E2BB8421AE64890BBE63B00 /* RiftLaunchScreen.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiftLaunchScreen.swift; sourceTree = "<group>"; };
+		44B98152A6CE49128C011C00 /* MKVRemux.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = MKVRemux.h; sourceTree = "<group>"; };
+		44B98152A6CE49128C011B00 /* MKVRemux.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; path = MKVRemux.c; sourceTree = "<group>"; };
+		44B98152A6CE49128C011A00 /* LocalMKVPlayback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalMKVPlayback.swift; sourceTree = "<group>"; };
+		44B98152A6CE49128C011F00 /* SampleBufferPlayback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SampleBufferPlayback.swift; sourceTree = "<group>"; };
+		44B98152A6CE49128C011E00 /* PlaybackSubtitles.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackSubtitles.swift; sourceTree = "<group>"; };
+		43E6A55ED6AB4217BF9A6CC0 /* PlaybackLanguages.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PlaybackLanguages.swift; sourceTree = "<group>"; };
+		7A8D95B20C9247E484142000 /* OfflineDownloads.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OfflineDownloads.swift; sourceTree = "<group>"; };
+		D074492D1AA640A5AC560010 /* DemoServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoServer.swift; sourceTree = "<group>"; };
+		D074492D1AA640A5AC560020 /* DemoMedia */ = {isa = PBXFileReference; lastKnownFileType = folder; path = DemoMedia; sourceTree = "<group>"; };
+		644AD5BE092D4809B7FACFB1 /* OnlineTrailers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnlineTrailers.swift; sourceTree = "<group>"; };
+		A7415123489D4AD19DF3E9C0 /* SetupWizard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SetupWizard.swift; sourceTree = "<group>"; };
+		B81A2E57FC734A88AA172B10 /* DeviceSync.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DeviceSync.swift; sourceTree = "<group>"; };
+		40FB0543B8454E5B9A6C80F4 /* RiftApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RiftApp.swift; sourceTree = "<group>"; };
+		4BEB6388ACF94B7EBFF07D0E /* Rift.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = Rift.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5C3DF4D2B5CB436BA29CF482 /* Jellyfin.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Jellyfin.swift; sourceTree = "<group>"; };
+		5D3099007D8A467FBB3DAAC3 /* RiftTV.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; path = RiftTV.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		6079CBCF57E34A96B3B4FAF5 /* MediaLibrary.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaLibrary.swift; sourceTree = "<group>"; };
+		63085B2E458D4D279A796738 /* Plex.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Plex.swift; sourceTree = "<group>"; };
+		67FA2DA103584B149AAA826E /* Diagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Diagnostics.swift; sourceTree = "<group>"; };
+		F7750214E38A4142A96B7C8D /* MediaServerDiagnostics.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaServerDiagnostics.swift; sourceTree = "<group>"; };
+		73B52FAF8C79490D9F347801 /* LinkedLibraries.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LinkedLibraries.swift; sourceTree = "<group>"; };
+		73B52FAF8C79490D9F347804 /* Media/ProviderLogoCredits.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = Media/ProviderLogoCredits.txt; sourceTree = "<group>"; };
+		73B52FAF8C79490D9F347807 /* BufferedDirectPlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BufferedDirectPlay.swift; sourceTree = "<group>"; };
+		79626CD1EAAE490E8B7686DB /* MediaServerAPI.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MediaServerAPI.swift; sourceTree = "<group>"; };
+		82641B324DD743A7AE4FBC71 /* Playback.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Playback.swift; sourceTree = "<group>"; };
+		A5ECB22B5B574D3E9B2FBD3C /* Emby.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Emby.swift; sourceTree = "<group>"; };
+		BFD3FE79A6BC40C68FF906B4 /* LibraryBrowser.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryBrowser.swift; sourceTree = "<group>"; };
+		DA1C436E597E494D832E98CE /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EC3F420DAA3A4FC98CBC63B0 /* Dashboard.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Dashboard.swift; sourceTree = "<group>"; };
+		AF933AE840164A9586312D00 /* Watchlist.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Watchlist.swift; sourceTree = "<group>"; };
+		D702B84FE1374838AB681A00 /* LibraryBrowsing.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryBrowsing.swift; sourceTree = "<group>"; };
+		A75020010000000000000011 /* ContinueWatchingSnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContinueWatchingSnapshot.swift; sourceTree = "<group>"; };
+		A75020010000000000000012 /* ContinueWatchingWidget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContinueWatchingWidget.swift; sourceTree = "<group>"; };
+		A75020010000000000000013 /* RiftWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; path = RiftWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		A75020010000000000000014 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		A75020010000000000000015 /* AppGroup.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = AppGroup.entitlements; sourceTree = "<group>"; };
+		AF85E82630AC4BC6BA953000 /* MovieThemeScanner.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MovieThemeScanner.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A8FECE7620984F7383C7C212 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D2B806AD518F48B78D037C1C /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A74920010000000000000023 /* RiftTopShelf */ = {
+			isa = PBXGroup;
+			children = (A74920010000000000000013, A74920010000000000000015, A74920010000000000000016, );
+			path = RiftTopShelf;
+			sourceTree = "<group>";
+		};
+		486BF7379FFA44109DE89C99 /* Rift */ = {
+			isa = PBXGroup;
+			children = (
+				AF85E82630AC4BC6BA953000 /* MovieThemeScanner.swift */,
+				40FB0543B8454E5B9A6C80F4 /* RiftApp.swift */,
+				A74920010000000000000011 /* ResumeInRift.swift */,
+				A74920010000000000000012 /* TopShelfStore.swift */,
+				2E2BB8421AE64890BBE63B00 /* RiftLaunchScreen.swift */,
+				AF933AE840164A9586312D00 /* Watchlist.swift */,
+				644AD5BE092D4809B7FACFB1 /* OnlineTrailers.swift */,
+				B81A2E57FC734A88AA172B10 /* DeviceSync.swift */,
+				D074492D1AA640A5AC560010 /* DemoServer.swift */,
+				D074492D1AA640A5AC560020 /* DemoMedia */,
+				A7415123489D4AD19DF3E9C0 /* SetupWizard.swift */,
+				63087F630A964C508DC61800 /* SetupHelp.swift */,
+				EC3F420DAA3A4FC98CBC63B0 /* Dashboard.swift */,
+				7A8D95B20C9247E484142000 /* OfflineDownloads.swift */,
+				63085B2E458D4D279A796738 /* Plex.swift */,
+				67FA2DA103584B149AAA826E /* Diagnostics.swift */,
+				F7750214E38A4142A96B7C8D /* MediaServerDiagnostics.swift */,
+				BFD3FE79A6BC40C68FF906B4 /* LibraryBrowser.swift */,
+				D702B84FE1374838AB681A00 /* LibraryBrowsing.swift */,
+				44B98152A6CE49128C011A00 /* LocalMKVPlayback.swift */,
+				44B98152A6CE49128C011B10 /* BlurayPlayback.swift */,
+				44B98152A6CE49128C011B20 /* DiscMetadata.swift */,
+				44B98152A6CE49128C011F00 /* SampleBufferPlayback.swift */,
+				44B98152A6CE49128C011E00 /* PlaybackSubtitles.swift */,
+				44B98152A6CE49128C011B00 /* MKVRemux.c */,
+				44B98152A6CE49128C011C00 /* MKVRemux.h */,
+				82641B324DD743A7AE4FBC71 /* Playback.swift */,
+				43E6A55ED6AB4217BF9A6CC0 /* PlaybackLanguages.swift */,
+				79626CD1EAAE490E8B7686DB /* MediaServerAPI.swift */,
+				A5ECB22B5B574D3E9B2FBD3C /* Emby.swift */,
+				73B52FAF8C79490D9F347801 /* LinkedLibraries.swift */,
+				73B52FAF8C79490D9F347807 /* BufferedDirectPlay.swift */,
+				6079CBCF57E34A96B3B4FAF5 /* MediaLibrary.swift */,
+				5C3DF4D2B5CB436BA29CF482 /* Jellyfin.swift */,
+				73B52FAF8C79490D9F347804 /* Media/ProviderLogoCredits.txt */,
+				DA1C436E597E494D832E98CE /* Assets.xcassets */,
+			);
+			path = Rift;
+			sourceTree = "<group>";
+		};
+		89CB9C66458D4A68BA00DCB8 = {
+			isa = PBXGroup;
+			children = (
+				486BF7379FFA44109DE89C99 /* Rift */,
+				63087F630A964C508DC61803 /* Setup_Guide.md */,
+				A74920010000000000000023 /* RiftTopShelf */,
+				A75020010000000000000023 /* RiftWidget */,
+				44B98152A6CE49128C011D00 /* HybridPlayback.xcconfig */,
+				44B98152A6CE49128C011D05 /* COPYING.LGPLv2.1 */,
+				44B98152A6CE49128C011B13 /* COPYING.libbluray */,
+				DFA584F65036409583879051 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		DFA584F65036409583879051 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				4BEB6388ACF94B7EBFF07D0E /* Rift.app */,
+				5D3099007D8A467FBB3DAAC3 /* RiftTV.app */,
+				A74920010000000000000014 /* RiftTopShelf.appex */,
+				A75020010000000000000013 /* RiftWidget.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A75020010000000000000023 /* RiftWidget */ = {
+			isa = PBXGroup;
+			children = (A75020010000000000000011, A75020010000000000000012, A75020010000000000000014, A75020010000000000000015, );
+			path = RiftWidget;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A74920010000000000000031 /* RiftTopShelf */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A74920010000000000000041;
+			buildPhases = (A74920010000000000000032, );
+			buildRules = ();
+			dependencies = ();
+			name = RiftTopShelf;
+			productName = RiftTopShelf;
+			productReference = A74920010000000000000014;
+			productType = "com.apple.product-type.app-extension";
+		};
+		4A8FC2828EF04AD3AE692F2E /* Rift */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6FA7B2CA44184E06B616E008 /* Build configuration list for PBXNativeTarget "Rift" */;
+			buildPhases = (
+				44B98152A6CE49128C011D01 /* Build hybrid playback libraries */,
+				B2C927D93D5E423DA9563698 /* Sources */,
+				D2B806AD518F48B78D037C1C /* Frameworks */,
+				5B272F6278DE4DC188C9AFE8 /* Resources */,
+				A75020010000000000000022 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A75020010000000000000024 /* RiftWidget */,
+			);
+			name = Rift;
+			productName = Rift;
+			productReference = 4BEB6388ACF94B7EBFF07D0E /* Rift.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D51D0BFB1182442DB5E0283D /* RiftTV */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = B391CD59E0754961B732A181 /* Build configuration list for PBXNativeTarget "RiftTV" */;
+			buildPhases = (
+				44B98152A6CE49128C011D02 /* Build hybrid playback libraries */,
+				6DCE27E1301A4AF9B4AD3E24 /* Sources */,
+				A8FECE7620984F7383C7C212 /* Frameworks */,
+				5A8890D2711744928ACF6035 /* Resources */,
+				A74920010000000000000022 /* Embed App Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				A74920010000000000000024,
+			);
+			name = RiftTV;
+			productName = RiftTV;
+			productReference = 5D3099007D8A467FBB3DAAC3 /* RiftTV.app */;
+			productType = "com.apple.product-type.application";
+		};
+		A75020010000000000000031 /* RiftWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A75020010000000000000041;
+			buildPhases = (A75020010000000000000032, );
+			buildRules = ();
+			dependencies = ();
+			name = RiftWidget;
+			productName = RiftWidget;
+			productReference = A75020010000000000000013;
+			productType = "com.apple.product-type.app-extension";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		45AD936572CD4E5EADC10E51 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 2720;
+			};
+			buildConfigurationList = DEF9D29220D14565AA3F7CF3 /* Build configuration list for PBXProject "Rift" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 89CB9C66458D4A68BA00DCB8;
+			productRefGroup = DFA584F65036409583879051 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				4A8FC2828EF04AD3AE692F2E /* Rift */,
+				D51D0BFB1182442DB5E0283D /* RiftTV */,
+				A74920010000000000000031 /* RiftTopShelf */,
+				A75020010000000000000031 /* RiftWidget */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		5A8890D2711744928ACF6035 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				73B52FAF8C79490D9F347805 /* Media/ProviderLogoCredits.txt in Resources */,
+				44B98152A6CE49128C011D06 /* FFmpeg licence in Resources */,
+				44B98152A6CE49128C011B14 /* libbluray notice in Resources */,
+				26E868B81C0D43B199016130 /* Assets.xcassets in Resources */,
+				D074492D1AA640A5AC560021 /* DemoMedia in Resources */,
+				63087F630A964C508DC61804 /* Setup_Guide.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		5B272F6278DE4DC188C9AFE8 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				73B52FAF8C79490D9F347806 /* Media/ProviderLogoCredits.txt in Resources */,
+				44B98152A6CE49128C011D07 /* FFmpeg licence in Resources */,
+				44B98152A6CE49128C011B15 /* libbluray notice in Resources */,
+				A62B225C8F2B4B1A99896938 /* Assets.xcassets in Resources */,
+				D074492D1AA640A5AC560022 /* DemoMedia in Resources */,
+				63087F630A964C508DC61805 /* Setup_Guide.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		44B98152A6CE49128C011D01 /* Build hybrid playback libraries */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = ();
+			name = "Build hybrid playback libraries";
+			outputPaths = (
+				"$(RIFT_REMUX_DIR)/include",
+				"$(RIFT_REMUX_DIR)/libbluray.a",
+				"$(RIFT_REMUX_DIR)/libavformat.a",
+				"$(RIFT_REMUX_DIR)/libavcodec.a",
+				"$(RIFT_REMUX_DIR)/libswresample.a",
+				"$(RIFT_REMUX_DIR)/libavutil.a",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "exec /bin/bash \"$SRCROOT/Scripts/build-xcode-remux.sh\"\n";
+		};
+		44B98152A6CE49128C011D02 /* Build hybrid playback libraries */ = {
+			isa = PBXShellScriptBuildPhase;
+			alwaysOutOfDate = 1;
+			buildActionMask = 2147483647;
+			files = ();
+			name = "Build hybrid playback libraries";
+			outputPaths = (
+				"$(RIFT_REMUX_DIR)/include",
+				"$(RIFT_REMUX_DIR)/libbluray.a",
+				"$(RIFT_REMUX_DIR)/libavformat.a",
+				"$(RIFT_REMUX_DIR)/libavcodec.a",
+				"$(RIFT_REMUX_DIR)/libswresample.a",
+				"$(RIFT_REMUX_DIR)/libavutil.a",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/bash;
+			shellScript = "exec /bin/bash \"$SRCROOT/Scripts/build-xcode-remux.sh\"\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A74920010000000000000032 /* Top Shelf Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (A74920010000000000000004, A74920010000000000000005, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6DCE27E1301A4AF9B4AD3E24 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E159A46EA443465AB37C2990 /* MediaServerAPI.swift in Sources */,
+				FFB309C57665459DA4E6E1DD /* Emby.swift in Sources */,
+				73B52FAF8C79490D9F347802 /* LinkedLibraries.swift in Sources */,
+				73B52FAF8C79490D9F347808 /* BufferedDirectPlay.swift in Sources */,
+				635229AF437549D184463310 /* MediaLibrary.swift in Sources */,
+				187CB550C5DE4C9AB1EB2E57 /* Jellyfin.swift in Sources */,
+				29F74E1EF8744BC89455A66C /* RiftApp.swift in Sources */,
+				A74920010000000000000001,
+				A74920010000000000000003,
+				AF933AE840164A9586312D01 /* Watchlist.swift in Sources */,
+				B81A2E57FC734A88AA172B12 /* DeviceSync.swift in Sources */,
+				A7415123489D4AD19DF3E9C2 /* SetupWizard.swift in Sources */,
+				63087F630A964C508DC61802 /* SetupHelp.swift in Sources */,
+				D074492D1AA640A5AC560012 /* DemoServer.swift in Sources */,
+				EC3F420DAA3A4FC98CBC63B1 /* Dashboard.swift in Sources */,
+				2E2BB8421AE64890BBE63B01 /* RiftLaunchScreen.swift in Sources */,
+				7A8D95B20C9247E484142001 /* OfflineDownloads.swift in Sources */,
+				A8C5468F645D454A9907F400 /* Plex.swift in Sources */,
+				44B98152A6CE49128C011A02 /* LocalMKVPlayback.swift in Sources */,
+				44B98152A6CE49128C011B12 /* BlurayPlayback.swift in Sources */,
+				44B98152A6CE49128C011B22 /* DiscMetadata.swift in Sources */,
+				44B98152A6CE49128C011F02 /* SampleBufferPlayback.swift in Sources */,
+				44B98152A6CE49128C011E02 /* PlaybackSubtitles.swift in Sources */,
+				44B98152A6CE49128C011B02 /* MKVRemux.c in Sources */,
+				B971909418BE41DD9E5D7553 /* Playback.swift in Sources */,
+				43E6A55ED6AB4217BF9A6CC1 /* PlaybackLanguages.swift in Sources */,
+				7ECD52B2EB254F6685CDC190 /* Diagnostics.swift in Sources */,
+				31A7B05C8EF14782A615D221 /* MediaServerDiagnostics.swift in Sources */,
+				1F1CC60016F84896A76B0B68 /* LibraryBrowser.swift in Sources */,
+				D702B84FE1374838AB681A01 /* LibraryBrowsing.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		B2C927D93D5E423DA9563698 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AF85E82630AC4BC6BA953001 /* MovieThemeScanner.swift in Sources */,
+				9A6554168493499D9A7F7599 /* MediaServerAPI.swift in Sources */,
+				29FFFD54E41542DCB38906A0 /* Emby.swift in Sources */,
+				73B52FAF8C79490D9F347803 /* LinkedLibraries.swift in Sources */,
+				73B52FAF8C79490D9F347809 /* BufferedDirectPlay.swift in Sources */,
+				D16EDE4D74754B8C910600DB /* MediaLibrary.swift in Sources */,
+				440E0C77805C4595A8E8D8C9 /* Jellyfin.swift in Sources */,
+				DE14EAFCC9624E93881BCA9B /* RiftApp.swift in Sources */,
+				A74920010000000000000002,
+				A75020010000000000000001 /* ContinueWatchingSnapshot.swift in Sources */,
+				AF933AE840164A9586312D02 /* Watchlist.swift in Sources */,
+				644AD5BE092D4809B7FACFB2 /* OnlineTrailers.swift in Sources */,
+				B81A2E57FC734A88AA172B11 /* DeviceSync.swift in Sources */,
+				A7415123489D4AD19DF3E9C1 /* SetupWizard.swift in Sources */,
+				63087F630A964C508DC61801 /* SetupHelp.swift in Sources */,
+				D074492D1AA640A5AC560011 /* DemoServer.swift in Sources */,
+				EC3F420DAA3A4FC98CBC63B2 /* Dashboard.swift in Sources */,
+				2E2BB8421AE64890BBE63B02 /* RiftLaunchScreen.swift in Sources */,
+				7A8D95B20C9247E484142002 /* OfflineDownloads.swift in Sources */,
+				A59933EBC5C1489AA2059DE5 /* Plex.swift in Sources */,
+				44B98152A6CE49128C011A01 /* LocalMKVPlayback.swift in Sources */,
+				44B98152A6CE49128C011B11 /* BlurayPlayback.swift in Sources */,
+				44B98152A6CE49128C011B21 /* DiscMetadata.swift in Sources */,
+				44B98152A6CE49128C011F01 /* SampleBufferPlayback.swift in Sources */,
+				44B98152A6CE49128C011E01 /* PlaybackSubtitles.swift in Sources */,
+				44B98152A6CE49128C011B01 /* MKVRemux.c in Sources */,
+				1A3F426CFDCE4307B2080E67 /* Playback.swift in Sources */,
+				43E6A55ED6AB4217BF9A6CC2 /* PlaybackLanguages.swift in Sources */,
+				9A90391429F0437C9DEA9413 /* Diagnostics.swift in Sources */,
+				A16C5D2D502C4E7D87A49123 /* MediaServerDiagnostics.swift in Sources */,
+				5A18060D35B54D03B477CCAB /* LibraryBrowser.swift in Sources */,
+				D702B84FE1374838AB681A02 /* LibraryBrowsing.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		A75020010000000000000032 /* Widget Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (A75020010000000000000002, A75020010000000000000003, );
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		A74920010000000000000024 = {isa = PBXTargetDependency; target = A74920010000000000000031; targetProxy = A74920010000000000000021; };
+		A75020010000000000000024 /* RiftWidget */ = {isa = PBXTargetDependency; target = A75020010000000000000031; targetProxy = A75020010000000000000021; };
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		A74920010000000000000043 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = RiftTopShelf/AppGroup.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(RIFT_TV_BUILD_NUMBER)";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RiftTopShelf/Info.plist;
+				MARKETING_VERSION = "$(RIFT_TV_MARKETING_VERSION)";
+				PRODUCT_BUNDLE_IDENTIFIER = lonewolf.rift.topshelf;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = appletvos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "appletvos appletvsimulator";
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				HEADER_SEARCH_PATHS = "";
+				LIBRARY_SEARCH_PATHS = "";
+				OTHER_LDFLAGS = "";
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 18.0;
+			};
+			name = Release;
+		};
+		A74920010000000000000042 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = RiftTopShelf/AppGroup.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(RIFT_TV_BUILD_NUMBER)";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = RiftTopShelf/Info.plist;
+				MARKETING_VERSION = "$(RIFT_TV_MARKETING_VERSION)";
+				PRODUCT_BUNDLE_IDENTIFIER = lonewolf.rift.topshelf;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = appletvos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "appletvos appletvsimulator";
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				HEADER_SEARCH_PATHS = "";
+				LIBRARY_SEARCH_PATHS = "";
+				OTHER_LDFLAGS = "";
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 18.0;
+			};
+			name = Debug;
+		};
+		2D58FDB05C4A434485009F5D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = RiftWidget/AppGroup.entitlements;
+				CURRENT_PROJECT_VERSION = "$(RIFT_IOS_BUILD_NUMBER)";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				"ENABLE_INCOMING_NETWORK_CONNECTIONS[sdk=macosx*]" = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				ENABLE_TESTABILITY = YES;
+				INFOPLIST_FILE = Rift/DeviceSync-iOS.plist;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Rift;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = "$(RIFT_IOS_MARKETING_VERSION)";
+				PRODUCT_BUNDLE_IDENTIFIER = lonewolf.rift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "Rift/PersonalFiles-Mac.entitlements";
+				"INFOPLIST_KEY_LSApplicationCategoryType[sdk=macosx*]" = "public.app-category.entertainment";
+				"PROVISIONING_PROFILE_REQUIRED[sdk=macosx*]" = YES;
+				"TOOLCHAIN_DIR[sdk=macosx*]" = "$(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain";
+			};
+			name = Debug;
+		};
+		3DD2A382B38445C094727728 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "TV Brand";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = RiftTopShelf/AppGroup.entitlements;
+				REGISTER_APP_GROUPS = YES;
+				CURRENT_PROJECT_VERSION = "$(RIFT_TV_BUILD_NUMBER)";
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_TESTABILITY = YES;
+				INFOPLIST_FILE = Rift/DeviceSync-tvOS.plist;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Rift;
+				MARKETING_VERSION = "$(RIFT_TV_MARKETING_VERSION)";
+				PRODUCT_BUNDLE_IDENTIFIER = lonewolf.rift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SUPPORTED_PLATFORMS = "appletvos appletvsimulator";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 18.0;
+			};
+			name = Debug;
+		};
+		5CB15B52AEC34368B3188AD3 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 44B98152A6CE49128C011D00 /* HybridPlayback.xcconfig */;
+			buildSettings = {
+				RIFT_IOS_BUILD_NUMBER = 1;
+				RIFT_IOS_MARKETING_VERSION = 0.1.0;
+				RIFT_WIDGET_APP_GROUP = group.lonewolf.rift.topshelf;
+				RIFT_TV_BUILD_NUMBER = 2;
+				RIFT_TV_MARKETING_VERSION = 0.1.0;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_OBJC_BRIDGING_HEADER = Rift/MKVRemux.h;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		865B98D2A7E94FEBB3B8D0D8 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "TV Brand";
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = RiftTopShelf/AppGroup.entitlements;
+				COPY_PHASE_STRIP = NO;
+				REGISTER_APP_GROUPS = YES;
+				CURRENT_PROJECT_VERSION = "$(RIFT_TV_BUILD_NUMBER)";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				INFOPLIST_FILE = Rift/DeviceSync-tvOS.plist;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Rift;
+				MARKETING_VERSION = "$(RIFT_TV_MARKETING_VERSION)";
+				PRODUCT_BUNDLE_IDENTIFIER = lonewolf.rift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = appletvos;
+				SUPPORTED_PLATFORMS = "appletvos appletvsimulator";
+				TARGETED_DEVICE_FAMILY = 3;
+				TVOS_DEPLOYMENT_TARGET = 18.0;
+			};
+			name = Release;
+		};
+		CB85C4766CA547C48B5C2CBB /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CODE_SIGN_STYLE = Automatic;
+				CODE_SIGN_ENTITLEMENTS = RiftWidget/AppGroup.entitlements;
+				COPY_PHASE_STRIP = NO;
+				CURRENT_PROJECT_VERSION = "$(RIFT_IOS_BUILD_NUMBER)";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				"ENABLE_INCOMING_NETWORK_CONNECTIONS[sdk=macosx*]" = YES;
+				ENABLE_OUTGOING_NETWORK_CONNECTIONS = YES;
+				INFOPLIST_FILE = Rift/DeviceSync-iOS.plist;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = Rift;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MARKETING_VERSION = "$(RIFT_IOS_MARKETING_VERSION)";
+				PRODUCT_BUNDLE_IDENTIFIER = lonewolf.rift;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
+				"CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = "Rift/PersonalFiles-Mac.entitlements";
+				"INFOPLIST_KEY_LSApplicationCategoryType[sdk=macosx*]" = "public.app-category.entertainment";
+				"TOOLCHAIN_DIR[sdk=macosx*]" = "$(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain";
+			};
+			name = Release;
+		};
+		D15156D14F5D4D60BAC08F6F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 44B98152A6CE49128C011D00 /* HybridPlayback.xcconfig */;
+			buildSettings = {
+				RIFT_IOS_BUILD_NUMBER = 1;
+				RIFT_IOS_MARKETING_VERSION = 0.1.0;
+				RIFT_WIDGET_APP_GROUP = group.lonewolf.rift.topshelf;
+				RIFT_TV_BUILD_NUMBER = 2;
+				RIFT_TV_MARKETING_VERSION = 0.1.0;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				DEAD_CODE_STRIPPING = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OBJC_BRIDGING_HEADER = Rift/MKVRemux.h;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A75020010000000000000042 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = RiftWidget/AppGroup.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(RIFT_IOS_BUILD_NUMBER)";
+				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "";
+				INFOPLIST_FILE = RiftWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Rift Continue Watching";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LIBRARY_SEARCH_PATHS = "";
+				MARKETING_VERSION = "$(RIFT_IOS_MARKETING_VERSION)";
+				OTHER_LDFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = lonewolf.rift.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				"TOOLCHAIN_DIR[sdk=macosx*]" = "$(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain";
+			};
+			name = Debug;
+		};
+		A75020010000000000000043 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_ENTITLEMENTS = RiftWidget/AppGroup.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = "$(RIFT_IOS_BUILD_NUMBER)";
+				DERIVE_MACCATALYST_PRODUCT_BUNDLE_IDENTIFIER = NO;
+				ENABLE_APP_SANDBOX = YES;
+				ENABLE_HARDENED_RUNTIME = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				HEADER_SEARCH_PATHS = "";
+				INFOPLIST_FILE = RiftWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Rift Continue Watching";
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				LIBRARY_SEARCH_PATHS = "";
+				MARKETING_VERSION = "$(RIFT_IOS_MARKETING_VERSION)";
+				OTHER_LDFLAGS = "";
+				PRODUCT_BUNDLE_IDENTIFIER = lonewolf.rift.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				REGISTER_APP_GROUPS = YES;
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = YES;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_OBJC_BRIDGING_HEADER = "";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				"TOOLCHAIN_DIR[sdk=macosx*]" = "$(DEVELOPER_DIR)/Toolchains/XcodeDefault.xctoolchain";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A74920010000000000000041 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (A74920010000000000000042, A74920010000000000000043, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6FA7B2CA44184E06B616E008 /* Build configuration list for PBXNativeTarget "Rift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2D58FDB05C4A434485009F5D /* Debug */,
+				CB85C4766CA547C48B5C2CBB /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		B391CD59E0754961B732A181 /* Build configuration list for PBXNativeTarget "RiftTV" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				3DD2A382B38445C094727728 /* Debug */,
+				865B98D2A7E94FEBB3B8D0D8 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DEF9D29220D14565AA3F7CF3 /* Build configuration list for PBXProject "Rift" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				5CB15B52AEC34368B3188AD3 /* Debug */,
+				D15156D14F5D4D60BAC08F6F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A75020010000000000000041 /* Build configuration list for PBXNativeTarget "RiftWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (A75020010000000000000042, A75020010000000000000043, );
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 45AD936572CD4E5EADC10E51 /* Project object */;
+}

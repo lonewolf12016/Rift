@@ -1,0 +1,28 @@
+# Local release and planning files
+/App Store Assets/
+/Master_Brief.md
+
+# Xcode and macOS
+.DS_Store
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+.build/
+*.xcarchive
+*.ipa
+*.dSYM*
+*.xcresult
+*.log
+
+# Local configuration, keys and signing material
+.env*
+*.local.xcconfig
+*.mobileprovision
+*.provisionprofile
+*.p8
+*.p12
+*.pem
+*.key
+*.cer
+*.keychain*

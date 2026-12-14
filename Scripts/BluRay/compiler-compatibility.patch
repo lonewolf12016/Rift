@@ -1,0 +1,63 @@
+--- a/src/file/dir_posix.c
++++ b/src/file/dir_posix.c
+@@ -32,11 +32,10 @@
+ #   include <dirent.h>
+ #endif
+ 
+-#if defined(__GLIBC__) && defined(__GLIBC_MINOR__)
+-#  if __GLIBC__ > 2 || (__GLIBC__ == 2 && __GLIBC_MINOR__ >= 24)
+-#    define USE_READDIR
+-#    include <errno.h>
+-#  endif
++#if defined(__APPLE__) || \
++    (defined(__GLIBC__) && (__GLIBC__ > 2 || (__GLIBC__ == 2 && __GLIBC_MINOR__ >= 24)))
++#  define USE_READDIR
++#  include <errno.h>
+ #endif
+ 
+ static void _dir_close_posix(BD_DIR_H *dir)
+--- a/src/util/strutl.c
++++ b/src/util/strutl.c
+@@ -112,7 +112,7 @@
+ 
+ char *str_print_hex(char *out, const uint8_t *buf, int count)
+ {
+-    static const char nibble[16] = "0123456789abcdef";
++    static const char nibble[] = "0123456789abcdef";
+     int zz;
+     for (zz = 0; zz < count; zz++) {
+         out[zz*2    ] = nibble[(buf[zz] >> 4) & 0xf];
+--- a/src/util/bits.c
++++ b/src/util/bits.c
+@@ -218,11 +218,11 @@
+     int bytes = (i_count + 7) >> 3;
+ 
+     if (bs->bb.p + bytes >= bs->bb.p_end) {
+-        bs->pos = bs->pos + (bs->bb.p - bs->bb.p_start);
++        const int64_t offset = bs->pos + (bs->bb.p - bs->bb.p_start);
+         left = bs->bb.i_left;
+-        file_seek(bs->fp, bs->pos, SEEK_SET);
+-        bs->size = file_read(bs->fp, bs->buf, BF_BUF_SIZE);
+-        bb_init(&bs->bb, bs->buf, bs->size);
++        if (_bs_read_at(bs, offset) < 0) {
++            return 0;
++        }
+         bs->bb.i_left = left;
+     }
+     return bb_read(&bs->bb, i_count);
+@@ -245,11 +245,11 @@
+     size_t bytes = (i_count + 7) >> 3;
+ 
+     if (bs->bb.p + bytes >= bs->bb.p_end) {
+-        bs->pos = bs->pos + (bs->bb.p - bs->bb.p_start);
++        const int64_t offset = bs->pos + (bs->bb.p - bs->bb.p_start);
+         left = bs->bb.i_left;
+-        file_seek(bs->fp, bs->pos, SEEK_SET);
+-        bs->size = file_read(bs->fp, bs->buf, BF_BUF_SIZE);
+-        bb_init(&bs->bb, bs->buf, bs->size);
++        if (_bs_read_at(bs, offset) < 0) {
++            return;
++        }
+         bs->bb.i_left = left;
+     }
+     bb_skip(&bs->bb, i_count);

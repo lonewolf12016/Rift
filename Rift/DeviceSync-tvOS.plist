@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleURLTypes</key>
+	<array>
+		<dict>
+			<key>CFBundleURLName</key>
+			<string>lonewolf.rift.topshelf</string>
+			<key>CFBundleURLSchemes</key>
+			<array>
+				<string>rift-topshelf</string>
+			</array>
+		</dict>
+	</array>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoads</key>
+		<true/>
+	</dict>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Rift finds media servers and WebDAV storage on your local network to show and play your files.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_webdav._tcp</string>
+		<string>_webdavs._tcp</string>
+	</array>
+	<key>NSApplicationServices</key>
+	<dict>
+		<key>Browses</key>
+		<array>
+			<dict>
+				<key>NSApplicationServiceIdentifier</key>
+				<string>Rift-Device-Setup</string>
+				<key>NSApplicationServicePlatformSupport</key>
+				<array>
+					<string>iOS</string>
+					<string>iPadOS</string>
+				</array>
+				<key>NSApplicationServiceUsageDescription</key>
+				<string>Copy your Rift server and library setup from your iPhone or iPad.</string>
+			</dict>
+		</array>
+	</dict>
+</dict>
+</plist>

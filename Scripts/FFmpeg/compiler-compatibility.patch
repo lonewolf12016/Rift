@@ -1,0 +1,45 @@
+--- a/libavcodec/h263dec.c
++++ b/libavcodec/h263dec.c
+@@ -612,7 +612,9 @@
+             ff_msmpeg4_decode_ext_header(h, buf_size) < 0)
+             h->c.er.error_status_table[h->c.mb_num - 1] = ER_MB_ERROR;
+ 
++#if CONFIG_WMV2_DECODER
+ frame_end:
++#endif
+     if (!h->c.studio_profile)
+         ff_er_frame_end(&h->c.er, NULL);
+ 
+--- a/libavutil/hwcontext_videotoolbox.c
++++ b/libavutil/hwcontext_videotoolbox.c
+@@ -540,6 +540,11 @@
+     }
+ }
+ 
++#define VT_CAN_CREATE_COLORSPACE \
++    ((TARGET_OS_OSX && __MAC_OS_X_VERSION_MAX_ALLOWED >= 100800) || \
++     (TARGET_OS_IOS && __IPHONE_OS_VERSION_MAX_ALLOWED >= 100000))
++
++#if VT_CAN_CREATE_COLORSPACE
+ /**
+  * Copy all attachments for the specified mode from the given buffer.
+  */
+@@ -569,6 +574,8 @@
+     #endif
+ }
+ 
++#endif
++
+ static int vt_pixbuf_set_colorspace(void *log_ctx,
+                                     CVPixelBufferRef pixbuf, const AVFrame *src)
+ {
+@@ -625,8 +632,7 @@
+     } else
+         CVBufferRemoveAttachment(pixbuf, kCVImageBufferGammaLevelKey);
+ 
+-#if (TARGET_OS_OSX && __MAC_OS_X_VERSION_MAX_ALLOWED >= 100800) || \
+-    (TARGET_OS_IOS && __IPHONE_OS_VERSION_MAX_ALLOWED >= 100000)
++#if VT_CAN_CREATE_COLORSPACE
+     if (__builtin_available(macOS 10.8, iOS 10, *)) {
+         CFDictionaryRef attachments =
+             vt_cv_buffer_copy_attachments(pixbuf, kCVAttachmentMode_ShouldPropagate);

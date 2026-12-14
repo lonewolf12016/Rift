@@ -1,0 +1,14 @@
+Rift uses these marks to identify compatible media servers.
+
+Plex chevron
+https://www.plex.tv/press/brand/
+https://www.plex.tv/wp-content/themes/plex/assets/img/favicons/plex-192.png
+
+Jellyfin icon by the Jellyfin contributors
+https://github.com/jellyfin/jellyfin-ux/blob/master/CONTRIBUTORS.md
+https://github.com/jellyfin/jellyfin-ux/blob/master/branding/SVG/icon-transparent.svg
+Converted to PNG. Licensed under Creative Commons Attribution-ShareAlike 4.0 International.
+https://creativecommons.org/licenses/by-sa/4.0/
+
+Emby icon
+https://emby.media/android-chrome-192x192.png

@@ -1,0 +1,412 @@
+{
+  "movies": [
+    {
+      "slug": "last-latitude",
+      "title": "The Last Latitude",
+      "year": 2025,
+      "genre": "Adventure",
+      "summary": "At a closing Antarctic station, a glaciologist follows a buried radio signal across the ice before the final evacuation."
+    },
+    {
+      "slug": "bronze-below",
+      "title": "The Bronze Below",
+      "year": 2024,
+      "genre": "Adventure",
+      "summary": "A salvage diver finds a submerged bell that could overturn a coastal village’s account of its founding."
+    },
+    {
+      "slug": "early-loaf",
+      "title": "The Early Loaf",
+      "year": 2025,
+      "genre": "Drama",
+      "summary": "Two siblings inherit a bakery and its pre-dawn regulars. Keeping the ovens on means learning what their mother promised the neighbourhood."
+    },
+    {
+      "slug": "salt-meridian",
+      "title": "Salt Meridian",
+      "year": 2023,
+      "genre": "Thriller",
+      "summary": "A surveyor stranded on a salt pan must decide which of two sets of tyre tracks will lead her to a missing field team."
+    },
+    {
+      "slug": "split-of-blue",
+      "title": "A Split of Blue",
+      "year": 2024,
+      "genre": "Drama",
+      "summary": "An evening track club talks a former sprinter into running one last relay after their floodlights are scheduled for removal."
+    },
+    {
+      "slug": "light-at-oul",
+      "title": "The Light at Oul",
+      "year": 2025,
+      "genre": "Thriller",
+      "summary": "On the longest night of the year, a young skipper takes the boat out when a lighthouse signals for a rescue that no one else can see."
+    },
+    {
+      "slug": "glasshouse-road",
+      "title": "Glasshouse Road",
+      "year": 2022,
+      "genre": "Mystery",
+      "summary": "A botanist returns to a shuttered conservatory and finds that its rarest plant has been kept alive by an anonymous visitor."
+    },
+    {
+      "slug": "ochre-house",
+      "title": "The Ochre House",
+      "year": 2025,
+      "genre": "Mystery",
+      "summary": "When the road washes out below a desert hotel, its new caretaker discovers an extra name on every guest register."
+    },
+    {
+      "slug": "weather-at-apogee",
+      "title": "Weather at Apogee",
+      "year": 2024,
+      "genre": "Science Fiction",
+      "summary": "An isolated weather observer begins receiving forecasts from twenty minutes in the future and tries to prevent a fatal ascent."
+    },
+    {
+      "slug": "spruce-and-varnish",
+      "title": "Spruce and Varnish",
+      "year": 2023,
+      "genre": "Drama",
+      "summary": "A retiring violin maker promises an unfinished instrument to a teenager who hears something its previous owners never did."
+    },
+    {
+      "slug": "waterline-map",
+      "title": "The Waterline Map",
+      "year": 2025,
+      "genre": "Mystery",
+      "summary": "During a drought, two cousins trace a hand-drawn chart to a shoreline the rising lake has kept hidden for decades."
+    },
+    {
+      "slug": "crosswind-mile",
+      "title": "The Crosswind Mile",
+      "year": 2022,
+      "genre": "Adventure",
+      "summary": "A mechanic and a stranded pilot must get a mail plane off a narrow grass runway before a storm cuts off the valley."
+    },
+    {
+      "slug": "north-of-lichen",
+      "title": "North of Lichen",
+      "year": 2025,
+      "genre": "Drama",
+      "summary": "A translator returns to a snowbound hillside and helps her father deliver the last letters from a post office that is closing for good."
+    },
+    {
+      "slug": "after-last-service",
+      "title": "After Last Service",
+      "year": 2024,
+      "genre": "Comedy",
+      "summary": "A chef puts on one last supper for her estranged family, then finds that the cookbook they came to collect has gone missing."
+    },
+    {
+      "slug": "low-morning-road",
+      "title": "Low Morning Road",
+      "year": 2023,
+      "genre": "Drama",
+      "summary": "A driving instructor and her most reluctant pupil take a mountain road in fog to return a long-overdue wedding dress."
+    },
+    {
+      "slug": "one-more-bridge",
+      "title": "One More Bridge",
+      "year": 2025,
+      "genre": "Thriller",
+      "summary": "A bicycle courier opens a misaddressed envelope and spends the rest of the night trying to get it back across the river."
+    },
+    {
+      "slug": "terrace-ferry",
+      "title": "The Terrace Ferry",
+      "year": 2024,
+      "genre": "Romance",
+      "summary": "A ferry engineer and a botanical illustrator try to finish a drawing of the coastline before the summer crossing ends."
+    }
+  ],
+  "series": [
+    {
+      "slug": "wheatline",
+      "title": "Along the Wheatline",
+      "year": 2022,
+      "genre": "Drama",
+      "summary": "When a new rail route threatens to divide their farms, two neighbours walk the proposed line to find a way around it.",
+      "seasons": [
+        [
+          "A Line in the Field",
+          "Rain at Mile Four",
+          "The Other Boundary"
+        ]
+      ]
+    },
+    {
+      "slug": "morrow-quay",
+      "title": "Morrow Quay",
+      "year": 2025,
+      "genre": "Mystery",
+      "summary": "Two local reporters uncover competing plans for a crumbling sea wall when a ferry timetable from 1974 lands on their desk.",
+      "seasons": [
+        [
+          "The Tide Ledger",
+          "A Voice at the Wall",
+          "Night Crossing",
+          "The Low-Water Line"
+        ],
+        [
+          "The Dry Dock",
+          "Three Minutes Late",
+          "A Light on the Pier"
+        ],
+        [
+          "A New Sounding",
+          "The Last Buoy",
+          "High Water"
+        ]
+      ]
+    },
+    {
+      "slug": "small-hours-above",
+      "title": "Small Hours Above",
+      "year": 2024,
+      "genre": "Science Fiction",
+      "summary": "An observatory crew has six nights to identify a pulse that seems to follow the buildings on one particular street.",
+      "seasons": [
+        [
+          "First Light",
+          "A Shift in the Plate",
+          "The Shadow Transit"
+        ],
+        [
+          "Guest Observer",
+          "The Missing Hour",
+          "Past the Meridian"
+        ]
+      ]
+    },
+    {
+      "slug": "the-flood-register",
+      "title": "The Flood Register",
+      "year": 2025,
+      "genre": "Thriller",
+      "summary": "After a river town floods, a clerk links household evacuation lists to a land dispute everyone thought had ended.",
+      "seasons": [
+        [
+          "The High Mark",
+          "The Spare Key",
+          "Below the Steps"
+        ],
+        [
+          "Dry Ground",
+          "Our Side of the River",
+          "The New Register"
+        ]
+      ]
+    },
+    {
+      "slug": "local-frequency",
+      "title": "Local Frequency",
+      "year": 2024,
+      "genre": "Comedy",
+      "summary": "A community station has a month to keep its licence, and its two least compatible hosts agree to share the breakfast slot.",
+      "seasons": [
+        [
+          "Dead Air",
+          "The Weather Window",
+          "A Song for Tuesday"
+        ]
+      ]
+    },
+    {
+      "slug": "amber-depth",
+      "title": "Amber Depth",
+      "year": 2023,
+      "genre": "Adventure",
+      "summary": "A cave survey in a decommissioned mine sends a geologist and her former mentor in search of an unmapped chamber.",
+      "seasons": [
+        [
+          "The Second Rope",
+          "The Line Runs Out",
+          "Above the Echo"
+        ]
+      ]
+    },
+    {
+      "slug": "peachline-orchard",
+      "title": "Peachline Orchard",
+      "year": 2025,
+      "genre": "Drama",
+      "summary": "Three sisters try to keep their family orchard solvent through blossom season while an old neighbour makes an offer for the land.",
+      "seasons": [
+        [
+          "The Early Bloom",
+          "Box of Ties",
+          "The First Picking"
+        ]
+      ]
+    },
+    {
+      "slug": "keel-and-signal",
+      "title": "Keel and Signal",
+      "year": 2024,
+      "genre": "Drama",
+      "summary": "A night-shift rail crew reconnects two isolated towns after a bridge closure throws the regional timetable into chaos.",
+      "seasons": [
+        [
+          "The Red Lamp",
+          "Out of Sequence",
+          "Platform Zero"
+        ]
+      ]
+    },
+    {
+      "slug": "courtyard-index",
+      "title": "The Courtyard Index",
+      "year": 2025,
+      "genre": "Mystery",
+      "summary": "An investigator traces a decade of anonymous postcards to a single courtyard shared by six buildings.",
+      "seasons": [
+        [
+          "The North Gate",
+          "Door Four",
+          "A Postcard in August"
+        ]
+      ]
+    },
+    {
+      "slug": "the-gorse-arch",
+      "title": "The Gorse Arch",
+      "year": 2023,
+      "genre": "Adventure",
+      "summary": "A pair of volunteer rangers tackle the exposed walking trail that once connected inland farms to the coast.",
+      "seasons": [
+        [
+          "The First Cairn",
+          "A Change in Rock",
+          "The Long Way Back"
+        ]
+      ]
+    },
+    {
+      "slug": "volcano-shift",
+      "title": "Volcano Shift",
+      "year": 2025,
+      "genre": "Science Fiction",
+      "summary": "Three people stationed on a restless volcanic island disagree about whether their instruments are recording a quake or a visitor.",
+      "seasons": [
+        [
+          "The Red Haze",
+          "Ground Truth",
+          "The Next Island"
+        ]
+      ]
+    },
+    {
+      "slug": "market-before-six",
+      "title": "Market Before Six",
+      "year": 2024,
+      "genre": "Comedy",
+      "summary": "A new market manager learns to open eighty stalls before dawn while the previous manager continues to arrive with a key.",
+      "seasons": [
+        [
+          "Pitch Thirty",
+          "Late Flowers",
+          "A Table for Two"
+        ]
+      ]
+    },
+    {
+      "slug": "the-reedline",
+      "title": "The Reedline",
+      "year": 2022,
+      "genre": "Drama",
+      "summary": "A biologist and a former eel fisher race through a season of field counts as developers close in on their wetland.",
+      "seasons": [
+        [
+          "The Boardwalk",
+          "Impossible Numbers",
+          "Return of the Eels"
+        ]
+      ]
+    },
+    {
+      "slug": "light-through-celluloid",
+      "title": "Light Through Celluloid",
+      "year": 2024,
+      "genre": "Drama",
+      "summary": "A family cinema’s new projectionist restores reels from a travelling roadshow and pieces together a film the town has forgotten.",
+      "seasons": [
+        [
+          "Burn Mark",
+          "The Wrong Reel",
+          "The Sunday Matinee"
+        ]
+      ]
+    },
+    {
+      "slug": "the-clerks-door",
+      "title": "The Clerk’s Door",
+      "year": 2025,
+      "genre": "Mystery",
+      "summary": "A court clerk finds contradictory notes on a bundle of old cases and asks a retiring stenographer to help read between the lines.",
+      "seasons": [
+        [
+          "A Matter of Record",
+          "Chamber Four",
+          "The Reserved Judgment"
+        ]
+      ]
+    },
+    {
+      "slug": "the-snowline-call",
+      "title": "The Snowline Call",
+      "year": 2025,
+      "genre": "Adventure",
+      "summary": "A volunteer rescue team balances the usual winter callouts with a search for a hiker who keeps leaving clear signs of a different route.",
+      "seasons": [
+        [
+          "Wind Across the Pass",
+          "Below the Ridge",
+          "A Late Descent"
+        ]
+      ]
+    },
+    {
+      "slug": "copper-water-yard",
+      "title": "Copperwater Yard",
+      "year": 2023,
+      "genre": "Drama",
+      "summary": "A marine repair yard takes on a rusted trawler that rekindles a rivalry between its owner and the retired shipbuilder next door.",
+      "seasons": [
+        [
+          "In for the Tide",
+          "The Slipway",
+          "First Launch"
+        ]
+      ]
+    },
+    {
+      "slug": "a-room-for-steps",
+      "title": "A Room for Steps",
+      "year": 2024,
+      "genre": "Drama",
+      "summary": "Dancers from the same studio create a new work together while their landlord prepares to turn the rehearsal room into flats.",
+      "seasons": [
+        [
+          "Count of Eight",
+          "The Other Partner",
+          "Open Studio"
+        ]
+      ]
+    },
+    {
+      "slug": "bay-three-morning",
+      "title": "Bay Three, Morning",
+      "year": 2025,
+      "genre": "Drama",
+      "summary": "At a district hospital, a night nurse and a transport worker try to fix a patient handoff that always seems to fail at dawn.",
+      "seasons": [
+        [
+          "Ready for Handover",
+          "Held at the Door",
+          "Morning List"
+        ]
+      ]
+    }
+  ]
+}

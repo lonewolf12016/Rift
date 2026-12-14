@@ -1,0 +1,10 @@
+RIFT_REMUX_DIR = $(DERIVED_FILE_DIR)/RiftRemux
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = $(inherited) RIFT_MKV_REMUX
+GCC_PREPROCESSOR_DEFINITIONS = $(inherited) RIFT_MKV_REMUX=1
+HEADER_SEARCH_PATHS = $(inherited) "$(RIFT_REMUX_DIR)/include"
+LIBRARY_SEARCH_PATHS = $(inherited) "$(RIFT_REMUX_DIR)"
+OTHER_LDFLAGS = $(inherited) -lbluray -lavformat -lavcodec -lswresample -lavutil -framework VideoToolbox -framework CoreVideo -framework CoreMedia -framework CoreFoundation
+// The native dependency build uses configure and make in a temporary directory.
+ENABLE_USER_SCRIPT_SANDBOXING = NO
+
+#include? "Signing.local.xcconfig"
