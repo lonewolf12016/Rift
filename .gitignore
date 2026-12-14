@@ -26,3 +26,19 @@ build/
 *.key
 *.cer
 *.keychain*
+
+# Local accounts, server settings and diagnostic exports
+.netrc
+*.local.json
+*.local.plist
+*.sqlite*
+*.db
+*.crash
+*.ips
+*.logarchive/
+*.har
+*.pfx
+*.keychain-db
+*.secrets
+secrets.json
+credentials.json
